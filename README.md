@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -303,4 +303,4 @@
         feather.replace();
     </script>
 </body>
-</html># comedy-classes-
+</html>
